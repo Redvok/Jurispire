@@ -1,0 +1,51 @@
+# Секреты и локальная конфигурация
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+
+# Логи
+*.log
+jurispire.log
+logs/
+
+# SQLite и локальные БД
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Сгенерированные документы
+/documents/*.docx
+/temp/*
+!/documents/.gitkeep
+!/temp/.gitkeep
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Архивы и временные выгрузки
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
